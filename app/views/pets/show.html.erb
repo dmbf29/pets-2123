@@ -1,0 +1,10 @@
+<div class="container">
+  <h1><%= @pet.name %></h1>
+  <p><%= @pet.address %></p>
+  <p><%= @pet.found_on %></p>
+  <p><%= @pet.species %></p>
+  <%= link_to "Home", pets_path, class: "btn btn-secondary"  %>
+  <%= link_to pet_path(@pet), data: { turbo_method: :delete, turbo_confirm: "Return #{@pet.name} to its owner?" }, class: "btn btn-secondary" do %>
+    <i class="fa-solid fa-basket-shopping"></i>
+  <% end %>
+</div>
